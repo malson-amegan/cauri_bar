@@ -1,0 +1,74 @@
+@media (max-width: 980px) {
+  :root { --header-height: 72px; }
+  .container { width:min(calc(100% - 32px),var(--container)); }
+  .menu-toggle { display:block; }
+  .nav-links {
+    position:fixed; z-index:101; inset:0; display:flex; flex-direction:column; justify-content:center;
+    gap:22px; background:rgba(17,16,15,.98); opacity:0; visibility:hidden; transform:translateY(-12px); transition:.25s ease;
+  }
+  .nav-links.open { opacity:1; visibility:visible; transform:none; }
+  .nav-links a { font-family:var(--serif); font-size:2rem; }
+  .nav-links .nav-cta { font-family:var(--sans); font-size:.72rem; }
+  .menu-toggle.open { position:relative; z-index:102; }
+  .menu-toggle.open span:first-child { transform:translateY(7px) rotate(45deg); }
+  .menu-toggle.open span:nth-child(2) { opacity:0; }
+  .menu-toggle.open span:last-child { transform:translateY(-7px) rotate(-45deg); }
+  .hero { min-height:680px; }
+  .intro-grid, .concept-grid, .contact-grid { grid-template-columns:1fr; gap:45px; }
+  .experience-grid { grid-template-columns:1fr 1fr; }
+  .experience-card:last-child { grid-column:1/-1; }
+  .experience-card { height:470px; }
+  .menu-grid { grid-template-columns:1fr 1fr; }
+  .concept-image { height:520px; }
+  .footer-grid { grid-template-columns:1.4fr 1fr 1fr; }
+  .footer-grid > div:last-child { grid-column:2; }
+}
+
+@media (max-width: 680px) {
+  .container { width:calc(100% - 28px); }
+  .section { padding:76px 0; }
+  h1 { font-size:clamp(3.1rem,16vw,5rem); }
+  h2 { font-size:clamp(2.35rem,12vw,3.5rem); }
+  .brand-mark { width:64px; height:64px; }
+  .brand-mark img { width:64px; height:64px; }
+  .hero { min-height:680px; height:100svh; }
+  .hero-content { padding-bottom:55px; }
+  .hero-copy { font-size:.95rem; }
+  .hero-actions { align-items:stretch; flex-direction:column; max-width:280px; }
+  .scroll-cue { display:none; }
+  .intro-grid { gap:20px; }
+  .experience-grid { grid-template-columns:1fr; }
+  .experience-card, .experience-card:last-child { height:430px; grid-column:auto; }
+  .gallery-grid { grid-template-columns:1fr; grid-template-rows:auto; }
+  .gallery-grid figure, .gallery-grid figure:first-child { height:280px; grid-row:auto; }
+  .page-hero { min-height:400px; }
+  .page-hero-content { padding-bottom:42px; }
+  .values-grid, .events-grid { grid-template-columns:1fr; }
+  .concept-image { height:420px; }
+  .menu-grid { grid-template-columns:1fr; }
+  .menu-card-image { height:230px; }
+  .home-info-grid, .reviews-grid { grid-template-columns:1fr; }
+  .photo-grid { columns:2; }
+  .lightbox { padding:20px; }
+  .reservation-form { grid-template-columns:1fr; }
+  .form-field.full { grid-column:auto; }
+  .contact-grid { gap:48px; }
+  .footer-grid { grid-template-columns:1fr 1fr; }
+  .footer-grid > div:first-child { grid-column:1/-1; }
+  .footer-grid > div:last-child { grid-column:auto; }
+  .footer-bottom { flex-direction:column; gap:8px; }
+  .cta-band { padding:70px 0; }
+  .whatsapp-float { width:52px; height:52px; right:14px; bottom:14px; }
+}
+
+@media (max-width: 420px) {
+  .photo-grid { columns:1; }
+  .footer-grid { grid-template-columns:1fr; }
+  .footer-grid > div:first-child { grid-column:auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { transition-duration:.01ms !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; }
+  .reveal { opacity:1; transform:none; }
+}

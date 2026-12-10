@@ -1,0 +1,12 @@
+@keyframes heroEnter {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-content .eyebrow,
+.hero-content h1,
+.hero-content .hero-copy,
+.hero-content .hero-actions,
+.page-hero-content { animation: heroEnter .8s both ease-out; }
+.hero-content h1 { animation-delay: .08s; }
+.hero-content .hero-copy { animation-delay: .16s; }
+.hero-content .hero-actions { animation-delay: .24s; }
