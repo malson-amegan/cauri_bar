@@ -48,6 +48,8 @@
   .menu-grid { grid-template-columns:1fr; }
   .menu-card-image { height:230px; }
   .home-info-grid, .reviews-grid { grid-template-columns:1fr; }
+  .chef-grid { grid-template-columns:1fr; gap:36px; }
+  .chef-image, .chef-image img { min-height:360px; height:360px; }
   .photo-grid { columns:2; }
   .lightbox { padding:20px; }
   .reservation-form { grid-template-columns:1fr; }

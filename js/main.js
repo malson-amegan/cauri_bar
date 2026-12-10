@@ -74,6 +74,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = new Date().getFullYear();
 
+  const openingStatus = document.querySelector("[data-opening-status]");
+  if (openingStatus) {
+    const now = new Date();
+    const day = now.getDay();
+    const minutes = now.getHours() * 60 + now.getMinutes();
+    const opens = day === 0 ? 690 : 660;
+    const closes = day === 1 ? 1410 : 1440;
+    const isOpen = minutes >= opens && minutes < closes;
+    openingStatus.textContent = isOpen ? "Ouvert maintenant" : "Fermé actuellement";
+    openingStatus.classList.toggle("closed", !isOpen);
+  }
+
   document.querySelectorAll(".menu-tab").forEach((button) => {
     button.addEventListener("click", () => {
       document.querySelectorAll(".menu-tab").forEach((item) => item.classList.remove("active"));

@@ -268,6 +268,47 @@ h3 { margin: 0; font-size: 1.55rem; }
 .review-card h3 { margin-top: 22px; font-family: var(--sans); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
 .review-stars { color: #c89a43; font-size: 1.1rem; letter-spacing: 0.12em; }
 .review-stars span { color: #b9b2a5; }
+.review-source { margin-top: 26px; color: #686157; }
+.review-source small { display: inline-block; margin-bottom: 8px; }
+.section-ivory .review-source .text-link { color: var(--black); }
+
+.chef-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 70px;
+  align-items: center;
+}
+.chef-image {
+  min-height: 520px;
+  overflow: hidden;
+  background: var(--charcoal);
+}
+.chef-image img {
+  height: 520px;
+  object-fit: cover;
+  object-position: center;
+}
+.chef-copy p:not(.eyebrow) { color: var(--muted); }
+.open-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ivory);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.open-status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #5bc27a;
+  box-shadow: 0 0 0 4px rgba(91, 194, 122, 0.12);
+}
+.open-status.closed::before { background: #cf765f; box-shadow: 0 0 0 4px rgba(207, 118, 95, 0.12); }
+.footer-bottom span:first-child { margin-right: 14px; }
 
 .menu-tabs { display:flex; flex-wrap:wrap; gap:8px; margin:35px 0; }
 .menu-tab { padding:10px 15px; border:1px solid var(--border); background:transparent; color:var(--ivory); font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; }
